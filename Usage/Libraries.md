@@ -69,6 +69,17 @@ The **Arduino-CMake** framework renames every given **Arduino-Library** name to 
 However, 3rd Party libraries don't always conform to this naming standard (e.g the **Adafruit_NeoPixel** library), which creates an invalid symbol to search for the framework.  
 In order to avoid this behavior, one should pass the `3RD_PARTY` option to the `find_arduino_library` function.
 
+Another way to use 3rd Party libraries is to by manually specifying its' sources.  
+What's really good with this approach is that it allows those libraries to be located anywhere in the system!  
+The downside? It also can't be found using `find_arduino_library`.  
+Nevertheless, in order to use this approach, one should call the `add_arduino_library` function. It accepts the following parameters:
+
+| Order | Name         | Description                                                  |
+| ----- | ------------ | ------------------------------------------------------------ |
+| 1st   | _target_name | Library's target name as it will be registered by CMake.     |
+| 2nd   | _board_id    | Hardware Board's ID as retrieved by the `get_board_id` function. |
+| 3rd   | _sources     | List of source files to include in the library target.       |
+
 ### User Libraries
 
 A user library's sources could be located anywhere in the host system, without any constraints.  
