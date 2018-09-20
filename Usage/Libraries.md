@@ -63,9 +63,7 @@ Also, board's ID has been retrieved as well.
 ### 3rd Party Arduino Libraries
 
 As well as **Built-in Libraries**, these should be found first and then linked to another target.
-However, they can also be stored inside **Arduino IDE**'s *Sketchbook Location*, controlled by the `ARDUINO_CMAKE_SKETCHBOOK_PATH` variable.  
-By default this variable is automatically set to the location configured in **Arduino IDE**, however, this option could be turned off by setting the option `AUTO_SET_SKETCHBOOK_PATH` to `OFF`.  
-The `ARDUINO_CMAKE_SKETCHBOOK_PATH` variable could then be passed a custom location, and that would be used to find 3rd Party libraries in instead.
+However, they can also be stored inside **Arduino IDE**'s *Sketchbook Location*, controlled by the `ARDUINO_CMAKE_SKETCHBOOK_PATH` variable.
 
 The **Arduino-CMake** framework renames every given **Arduino-Library** name to an *Arduino-Compliant* name, which is `PascalCase`.  
 However, 3rd Party libraries don't always conform to this naming standard (e.g the **Adafruit_NeoPixel** library), which creates an invalid symbol to search for the framework.  

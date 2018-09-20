@@ -7,13 +7,14 @@
     - [[Creating First Program]]
     - [[Generating CMake]]
     - [[Building Project]]
+    - [[Using Sketchbook]]
   - **Usage**
     - [[Creating Program]]
     - [[Uploading Program]]
     - [[Libraries]]
     - [[Sketches]]
     - [[Examples]]
-    - [[Bootloaders]]
+    - [[Programmers]]
     - [[Build Flags]]
     - [[Building With Make]]
     - **Advanced**
