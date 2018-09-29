@@ -14,7 +14,6 @@
     - [[Libraries]]
     - [[Sketches]]
     - [[Examples]]
-    - [[Programmers]]
     - [[Build Flags]]
     - [[Building With Make]]
     - **Advanced**

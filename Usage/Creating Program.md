@@ -10,7 +10,7 @@ It accepts the following parameters:
 | ----- | ------------ | ------------------------------------------------------------ | --------- |
 | 1st   | _target_name | Target's name as it will be registered by CMake.             | Yes       |
 | 2nd   | _board_id    | Hardware Board's ID as retrieved by the `get_board_id` function. | Yes       |
-| 3rd   | _srcs        | List of source files to include in the executable target.    | Yes       |
+|       | _srcs        | List of source files to include in the executable target.    | No        |
 
 Let's look at an example which creates an executable/program consisting of 2 source files and a header:
 
