@@ -12,6 +12,12 @@
     - [[Creating Program]]
     - [[Uploading Program]]
     - [[Libraries]]
+    - **Libraries**
+      - [[Built-in Libraries]]
+      - [[3rd Party Libraries]]
+      - [[Header-Only Libraries]]
+      - [[User Libraries]]
+      - [[Libraries API]]
     - [[Sketches]]
     - [[Examples]]
     - [[Build Flags]]
