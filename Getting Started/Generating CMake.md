@@ -38,7 +38,7 @@ In order to solve this issue, you should do the following:
 
 2. Run CMake with the following argument:
 
-   ```
+   ```None
    -DCMAKE_MAKE_PROGRAM=${ARDIUNO_SDK_PATH}/hardware/tools/avr/utils/bin/make.exe
    ```
 

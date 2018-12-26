@@ -24,7 +24,7 @@ It accepts the following parameters:
 | 1st   | _target_name  | Target's name as it will be registered by CMake.             | Yes       |
 | 2nd   | _board_id     | Hardware Board's ID as retrieved by the `get_board_id` function. | Yes       |
 | 3rd   | _example_name | Name of the Arduino Example to use, case-insensitive. Name is expected to be a valid, existing example. | Yes       |
-| -     | CATEGORY _cat | Name of the category the example belongs to. It helps optimizing the search process to find the example in the SDK. <br />Use only if name is accurate. | No        |
+| -     | CATEGORY _cat | Name of the category the example belongs to. It helps optimizing the search process to find the example in the SDK. Only use if name is accurate. | No        |
 
 The example below shows how to use the **Blink** example:
 

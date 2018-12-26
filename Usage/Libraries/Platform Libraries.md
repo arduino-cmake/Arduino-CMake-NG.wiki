@@ -11,4 +11,3 @@ link_arduino_library(my_target SPI ${board_id})
 
 Note that the example above assumes the `my_target` target has already been created earlier.  
 Also, board's ID has been retrieved as well.
-

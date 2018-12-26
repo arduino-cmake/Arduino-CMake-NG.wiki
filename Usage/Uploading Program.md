@@ -28,6 +28,7 @@ upload_arduino_target(my_target_name "${board_id}" /dev/ttyACM0)
 ```cmake
 upload_arduino_target(my_target_name "${board_id}" COM3)
 ```
+
 Assume that the board ID has been retrieved earlier and the executable target has already been created.
 
 ### Uploading Multiple Targets

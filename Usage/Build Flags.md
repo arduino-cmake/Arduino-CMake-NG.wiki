@@ -6,7 +6,7 @@ What it means is that the framework already does all the heavy lifting for you, 
 
 ### Setting Custom Flags
 
-**Warning:** Before reading this, **<u>please</u>** carefully read the **passage above**.
+**Warning:** Before reading this, ***please*** carefully read the **passage above**.
 
 #### Compiler Flags
 

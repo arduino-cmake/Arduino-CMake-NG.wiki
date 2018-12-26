@@ -10,4 +10,3 @@ There are 2 ways to enable its' use by the framework:
 Currently, the use of the *Sketchbook Location* can be witnessed when finding 3rd Party libraries.
 
 > **Note:** The Arduino IDE itself must be run at least once in order to create a preferences file where the *Sketchbook Location* is pointed, so make sure you do that before leveraging *Sketchbook* support!
-

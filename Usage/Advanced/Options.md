@@ -7,4 +7,3 @@ The following table describes all the options supported by **Arduino-CMake**, an
 | USE_CUSTOM_PLATFORM_HEADER                   | Whether to expect and use a custom-supplied platform header, skipping the selection algorithm | OFF           |
 | USE_ARCHLINUX_BUILTIN_SUPPORT                | Whether to use Arduino CMake's built-in support for the arch Linux distribution | ON            |
 | CONVERT_SKETCHES_IF_CONVERTED_SOURCES_EXISTS | Whether to convert sketches to source files even if converted sources already exist - Force conversion | OFF           |
-

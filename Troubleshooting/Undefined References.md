@@ -13,4 +13,3 @@ The contents of the `__cxa_pure_virtual` function can be any error handling code
 This function will be called whenever a pure virtual function is called.
 
 Also see [What is the purpose of cxa_pure_virtual](http://stackoverflow.com/questions/920500/what-is-the-purpose-of-cxa-pure-virtual)
-

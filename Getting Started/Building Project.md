@@ -13,5 +13,5 @@ Unlike desktop applications, Arduino programs can't be run directly on the host 
 To make that happen, an **"Upload"** process should occur, where the built program binary is uploaded/transferred to the hardware board, usually through a USB.
 
 **Arduino-CMake** takes care of that by exposing an API for uploading the program.
-It should be **<u>the last CMake instruction</u>** in the `CMakeLists.txt` file, **after** the instruction to create the program's executable. This instruction will initiate an upload process at the end of each build.
+It should be ***the last CMake instruction*** in the `CMakeLists.txt` file, **after** the instruction to create the program's executable. This instruction will initiate an upload process at the end of each build.
 The complete docs on how to use the API can be found in [[Uploading Program]].

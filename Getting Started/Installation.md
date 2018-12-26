@@ -7,10 +7,10 @@ Listed below are the steps required to install **Arduino-CMake** for each suppor
 
 Manually install the following packages, preferably with your package manager:
 
-*  `gcc-avr` - AVR GNU GCC compiler
-*  `binutils-avr` - AVR binary tools
-*  `avr-libc` - AVR C library
-*  `avrdude` - Firmware uploader
+* `gcc-avr` - AVR GNU GCC compiler
+* `binutils-avr` - AVR binary tools
+* `avr-libc` - AVR C library
+* `avrdude` - Firmware uploader
 
 Then, download and install the [Arduino SDK](https://www.arduino.cc/en/Main/Software).
 It's considered best practice to install it to `/usr/share` as this is where **Arduino-CMake** looks for it by default, however, it is not mandatory.

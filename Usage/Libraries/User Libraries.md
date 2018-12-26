@@ -21,13 +21,13 @@ The following is a list of common and recommended places where user libraries sh
 1. Inside the project's root directory, under a sub-directory named after the library.  
    Example:
 
-   ```
+   ```none
    |-Project Root
-   	|-Library
-   		|-include
-   			|-Library.h
-   		|-src
-   			|-Library.c
+        |-Library
+           |-include
+               |-Library.h
+           |-src
+               |-Library.c
    ```
 
 2. Inside the project's root directory, under a sub-directory named *dependencies* where all other user libraries are located.  
@@ -45,15 +45,15 @@ link_arduino_library(my_target Robotics_lib ${board_id})
 Where `${CMAKE_SOURCE_DIR}` is the parent directory of the project's main `CMakeLists.txt` file.  
 The directory structure of the example is as follows:
 
-```
+```none
 |-Project Root
-	|-dependencies
-		|-include
-			|-Robotics.h
-		|-src
-			|-Robotics.c
-	|-src
-	|-CMakeLists.txt
+    |-dependencies
+        |-include
+            |-Robotics.h
+        |-src
+            |-Robotics.c
+    |-src
+    |-CMakeLists.txt
 ```
 
 Note that the example above assumes the `my_target` target has already been created earlier.  

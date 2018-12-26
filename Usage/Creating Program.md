@@ -1,4 +1,4 @@
-Creating a program or an *executable* is probably the most important thing in any programming context, and Arduino isn't different. 
+Creating a program or an *executable* is probably the most important thing in any programming context, and Arduino isn't different.  
 
 > Some may refer to an Arduino executable as a *Firmware*, since that's the only code that lives on the board
 

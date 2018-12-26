@@ -31,8 +31,8 @@ The following paths are searched during the procedure:
 
 Besides,  the following sub-directories are searched under every path mentioned above:
 
-- **libraries**
-- **dependencies**
+* **libraries**
+* **dependencies**
 
 #### Library Architecture
 

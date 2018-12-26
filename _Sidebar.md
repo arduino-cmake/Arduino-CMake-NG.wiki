@@ -1,4 +1,4 @@
-### Arduino CMake Project Docs
+# Arduino CMake Project Docs
 
 - **[[Arduino CMake|Home]]**
   - **[[License|LICENSE]]**
