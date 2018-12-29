@@ -14,6 +14,7 @@
     - [[Libraries]]
     - **Libraries**
       - [[Built-in Libraries]]
+      - [[Platform Libraries]]
       - [[3rd Party Libraries]]
       - [[Header-Only Libraries]]
       - [[User Libraries]]
@@ -27,4 +28,3 @@
   - **Troubleshooting**
     - [[Undefined References]]
     - [[Other]]
-
