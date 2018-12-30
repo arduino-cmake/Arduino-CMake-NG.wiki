@@ -6,7 +6,7 @@ In order to use a platform library, one should simply link it to a target, usual
 The following example shows how to use the **SPI** platform library:
 
 ```cmake
-link_arduino_library(my_target SPI ${board_id})
+link_platform_library(my_target SPI ${board_id})
 ```
 
 Note that the example above assumes the `my_target` target has already been created earlier.  

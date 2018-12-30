@@ -27,11 +27,27 @@ Libraries can be found using the `find_arduino_library` function. It accepts the
 
 #### Link
 
+##### Arduino Libraries
+
 Libraries can be linked to a target using the `link_arduino_library` function. It accepts the following parameters:
 
 | Order | Name                 | Description                                                  | Required? |
 | ----- | -------------------- | ------------------------------------------------------------ | --------- |
 | 1st   | _target_name         | Name of the target to link to, usually an executable created with `add_arduino_executable` | Yes       |
 | 2nd   | _library_target_name | Name of a library target. If it's an **Arduino Library**, it's the name found earlier with `find_arduino_library`.  Otherwise, it's the target created with CMake's `add_library`. | Yes       |
+| 3rd   | _board_id            | Hardware Board's ID as retrieved by the `get_board_id` function. | Yes       |
+| -     | HEADER_ONLY          | Whether the linked library should be treated as a header-only library | NO        |
+
+##### Platform Libraries
+
+Platform libraries such as SPI, Wire, etc. have a separate function for linking them to a target.
+This function is named `link_platform_library` and accepts the following parameters:
+
+Libraries can be linked to a target using the `link_arduino_library` function. It accepts the following parameters:
+
+| Order | Name                 | Description                                                  | Required? |
+| ----- | -------------------- | ------------------------------------------------------------ | --------- |
+| 1st   | _target_name         | Name of the target to link to, usually an executable created with `add_arduino_executable` | Yes       |
+| 2nd   | _platform_library_name | Name of a platform library. | Yes       |
 | 3rd   | _board_id            | Hardware Board's ID as retrieved by the `get_board_id` function. | Yes       |
 | -     | HEADER_ONLY          | Whether the linked library should be treated as a header-only library | NO        |
